@@ -19,7 +19,7 @@ Run SV discovery with Mako configuration file and default parameter settings.
 ```
 java -jar Mako.jar -R /path/to/ref.fa -F /path/to/sampleName.mako.cfg
 ```
-see details of parameter selection in [Best practice](https://github.com/jiadong324/Mako/wiki/Best-practice).
+see details of parameter selection in [Best practice](https://github.com/xjtu-omics/Mako/wiki/Best-practice).
 
 ##### Step3: convert Mako raw output to VCF format
 ```
@@ -27,7 +27,7 @@ python ParseMako.py tovcf -m sampleName_mako_calls.txt -o sampleName_mako.vcf -r
 ```
 
 # Files format
-see details in the [Files format](https://github.com/jiadong324/Mako/wiki/Files-format) page.
+see details in the [Files format](https://github.com/xjtu-omics/Mako/wiki/Files-format) page.
 
 # Orthogonal validation
-see details in the [Validations](https://github.com/jiadong324/Mako/wiki/Validations) page.
+see details in the [Validations](https://github.com/xjtu-omics/Mako/wiki/Validations) page.
