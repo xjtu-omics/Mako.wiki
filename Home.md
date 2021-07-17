@@ -21,10 +21,16 @@ java -jar Mako.jar -R /path/to/ref.fa -F /path/to/sampleName.mako.cfg
 ```
 see details of parameter selection in [Best practice](https://github.com/xjtu-omics/Mako/wiki/Best-practice).
 
+##### Optional: filter Mako output
+
+It is recommended to filter Mako raw output with RepeatMasker. 'Simple_repeat' might introduce a large number of 'DUP,INS' like events due to short-read mapping issue. This function will be added to ParseMako.py in the next updates.
+
 ##### Step3: convert Mako raw output to VCF format
 ```
 python ParseMako.py tovcf -m sampleName_mako_calls.txt -o sampleName_mako.vcf -r /path/to/ref.fa -s sampleName
 ```
+
+
 
 # Files format
 see details in the [Files format](https://github.com/xjtu-omics/Mako/wiki/Files-format) page.
